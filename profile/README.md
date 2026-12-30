@@ -30,7 +30,7 @@
 ## Contributing
 
 - [Development rules](https://github.com/openhealth-fhir/openhealth-dev-rules)
-- [Branch and release rules](https://github.com/openhealth-fhir/openhealth-dev-rules/blob/main/docs/branching.md): the default branch is the release; work on `feature/*` or `bugfix/*` branches.
+- [Branch and release rules](https://github.com/openhealth-fhir/openhealth-dev-rules/blob/master/docs/branching.md): the default branch is the release; work on `feature/*` or `bugfix/*` branches.
 - Use synthetic data only. Never commit patient data or credentials.
 
 > These projects are under development and are not a certified medical device or a production EMR.
